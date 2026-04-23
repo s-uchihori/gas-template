@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# env & secrets
+.env
+.env.local
+.clasp-scopes.txt
+.clasprc.json
+*.clasprc.json
+client_secret*.json
+
+# build / logs
+*.log
+projects/**/dist/
+.cache/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

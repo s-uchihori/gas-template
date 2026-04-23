@@ -1,0 +1,27 @@
+{
+  "name": "gas-template",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "gas:login": "node tools/login.mjs",
+    "gas:new": "node tools/new-project.mjs",
+    "gas:build": "node tools/build.mjs",
+    "gas:push": "node tools/build.mjs && clasp -P projects/$PROJECT push -f",
+    "gas:pull": "clasp -P projects/$PROJECT pull",
+    "gas:run": "clasp -P projects/$PROJECT run-function",
+    "gas:logs": "clasp -P projects/$PROJECT tail-logs",
+    "gas:status": "clasp -P projects/$PROJECT show-file-status",
+    "gas:who": "clasp show-authorized-user",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.3.0",
+    "@types/google-apps-script": "^1.0.0",
+    "typescript": "^5.5.0"
+  }
+}
